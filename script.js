@@ -5,12 +5,12 @@ const particlesContainer = document.getElementById('particles-container');
 let isSpinning = false;
 
 const messages = {
-    1: "¡Salió el número 1! 🌟",
-    2: "¡Genial! ¡Un 2 como los patitos! 🦆",
-    3: "¡Fantástico! ¡Un 3 de la suerte! ☘️",
-    4: "¡Súper! ¡Un 4 como un cuadrado! 🔲",
-    5: "¡Increíble! ¡Choca esos 5! 🖐️",
-    6: "¡Felicidades! ¡El máximo, un 6! 🚀"
+    1: "¡1 Mordida!🍔 ",
+    2: "¡Genial! ¡2 Mordidas! 🍔😋",
+    3: "¡Fantástico! ¡3 Mordidas! 😮🍔",
+    4: "¡Súper! ¡4 Mordidas! 🍽️🍔",
+    5: "¡Increíble! ¡5 Mordidas! 🖐️🍔",
+    6: "¡Felicidades! ¡El máximo,6 Mordidas! 😋"
 };
 
 const diceColors = ['#FF5733', '#33FF57', '#3357FF', '#F3FF33', '#FF33F3', '#00F5FF'];
@@ -97,7 +97,7 @@ function rollDiceRuleta(e) {
         noiseBuffer = createNoiseBuffer(audioCtx);
     }
 
-    luckyMessage.innerText = "🎲 ¡Girando la ruleta! 🎲";
+    luckyMessage.innerText = "🎲 ¡Girando los Daditos! 🎲";
     
     let currentDelay = 40;     
     const maxDelay = 600;     
